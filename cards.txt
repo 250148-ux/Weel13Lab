@@ -1,0 +1,5 @@
+What is a variable?|A named container that stores a value in memory
+What does static mean in Java?|Belongs to the class, not to any instance
+What is polymorphism?|The ability of one interface to be used for different types
+What is a constructor?|A special method called when an object is created
+What does void mean?|The method returns no value
